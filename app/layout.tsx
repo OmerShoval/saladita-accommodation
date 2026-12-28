@@ -4,9 +4,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://saladita-accommodation.vercel.app"),
   title: "Saladita Surf Clinic — Accommodation",
-  description: "Your home for the Saladita Surf Clinic, December 5–15, 2027. A modern villa by the best longboard wave in Mexico — only five rooms.",
+  description: "Your home for the Saladita Surf Clinics, Nov 16–26 and Dec 1–11, 2027. A modern villa by the best longboard wave in Mexico — only five rooms.",
   openGraph: {
-    title: "Saladita Surf Clinic — December 5–15, 2027",
+    title: "Saladita Surf Clinics — Nov 16–26 and Dec 1–11, 2027",
     description: "A modern villa by the best longboard wave in Mexico. Only five rooms.",
     images: ["/images/pool-aerial.jpg"],
   },

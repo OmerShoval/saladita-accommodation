@@ -3,7 +3,7 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import type { Content } from "../content";
 
-const PRICES = { private: 4400, shared: 3600 } as const;
+const PRICES = { private: 4400, shared: 3900 } as const;
 const GUESTS = { private: 1, shared: 2 } as const;
 type Kind = keyof typeof PRICES;
 const KINDS: Kind[] = ["private", "shared"];
