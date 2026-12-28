@@ -63,10 +63,10 @@ export default function Site({ lang }: { lang: Lang }) {
         <Gallery shots={shots(SPACE, t.space.alts)} ui={t.ui} className="g-space" sizes="(max-width: 760px) 100vw, 60vw" />
       </section>
 
-      {/* FIVE ROOMS */}
+      {/* FOUR GUEST ROOMS */}
       <section className="dark">
         <div className="wrap split">
-          <div className="five-num reveal" aria-hidden="true">5</div>
+          <div className="five-num reveal" aria-hidden="true">4</div>
           <div className="reveal" style={delay(0.12)}>
             <p className="eyebrow">{t.five.eyebrow}</p>
             <h2 className="h2"><Lines t={t.five.title} /></h2>

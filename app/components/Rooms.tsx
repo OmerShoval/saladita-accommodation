@@ -68,9 +68,9 @@ export default function Rooms({ t }: { t: Content["rooms"] }) {
         </div>
         <p className="rate-line">{t.line}</p>
 
-        {/* Five rooms; only yours is filled in — one guest, or you and your partner. */}
+        {/* Four guest rooms; only yours is filled in — one guest, or you and your partner. */}
         <div className="doors" aria-hidden="true">
-          {[1, 2, 3, 4, 5].map((n) => (
+          {[1, 2, 3, 4].map((n) => (
             <div className={`door${n === 3 ? " mine" : ""}`} key={n}>
               <span className="door-n">{n}</span>
               {n === 3 && (
