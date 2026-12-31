@@ -3,7 +3,7 @@
 export type Lang = "en" | "he";
 
 const en = {
-  nav: { brand: "Saladita Surf Clinic", date: "Nov 16–26 · Dec 1–11, 2027", cta: "Rooms & Rates", switchLong: "עברית", switchShort: "עב", switchHref: "/he" },
+  nav: { brand: "Saladita Surf Clinic", date: "Nov 16–26 · Dec 1–11, 2027", cta: "Save Your Spot", switchLong: "עברית", switchShort: "עב", switchHref: "/he" },
   hero: {
     alt: "Villa pool with palm trees",
     date: "Two clinics · Nov 16 – 26 or Dec 1 – 11, 2027 · Saladita, Mexico",
@@ -16,7 +16,7 @@ const en = {
     { label: "Clinic 1", value: "Nov 16 – 26", sub: "2027" },
     { label: "Duration", value: "10 Nights", sub: "11 Days" },
     { label: "Clinic 2", value: "Dec 1 – 11", sub: "2027" },
-    { label: "Rooms", value: "Only Four", sub: "A small, VIP-level clinic" },
+    { label: "Rooms", value: "Only Four", sub: "For guests, of the villa's five" },
     { label: "Location", value: "Saladita", sub: "Guerrero, Mexico" },
   ],
   space: {
@@ -40,13 +40,17 @@ const en = {
     title: ["Everything you need,", "nothing you don't."],
     items: [
       { title: "Private Pool", desc: "A long lap pool framed by palms — for recovery, cooling off, or just floating." },
-      { title: "Private Rooms", desc: "Minimalist rooms with king beds, concrete headboards, AC, and built-in wardrobes." },
+      { title: "Private Rooms", desc: "Minimalist rooms with concrete headboards, AC, and built-in wardrobes." },
       { title: "Full Kitchen", desc: "A chef-grade open kitchen with everything you need to cook for the group." },
       { title: "Hammock Lounge", desc: "A rope-net ceiling lounge above the courtyard — ideal for stretching and decompressing." },
       { title: "Movie Nights", desc: "Projector setup for surf film evenings after long days in the water." },
       { title: "Workspace", desc: "Each room has a built-in concrete desk for those who need to stay connected." },
       { title: "Air Conditioning", desc: "Every room is fully air-conditioned for a deep night's sleep." },
       { title: "Tropical Garden", desc: "Vine-covered walls and palm trees throughout — nature woven into the architecture." },
+      { title: "Full Cleaning", desc: "The whole villa gets a full cleaning every three days." },
+      { title: "Our Cook", desc: "Breakfast every morning. Dinner at the house is an optional extra, and on the other nights we go out to restaurants." },
+      { title: "Filming & Analysis", desc: "Your surfing filmed from the beach, and a one-on-one with Omer every day." },
+      { title: "Airport Transfer", desc: "A 45-minute ride from Ixtapa/Zihuatanejo (ZIH), arranged for you." },
     ],
   },
   community: {
@@ -69,7 +73,7 @@ const en = {
       { time: "10:00 – 12:00", title: "One-on-one with Omer", text: "A personal talk and video analysis with Omer, one-on-one — every single day." },
       { time: "Midday", title: "Free surf", text: "Back in the water together. Fun, filming, exciting." },
       { time: "Afternoon", title: "Sunset", text: "We hang out, eat, and watch the sunset." },
-      { time: "Evening", title: "Screening", text: "We screen the day's videos and watch them as a group. Dinner at the house with our cook is an optional extra." },
+      { time: "Evening", title: "Screening", text: "We screen the day's videos and watch them as a group. Dinner at the house with our cook is an optional extra, and on the other nights we go out to restaurants." },
       { time: "Night", title: "The local community", text: "We go out to meet the local community." },
     ],
     outro: "Just a little flow.",
@@ -84,16 +88,27 @@ const en = {
   rooms: {
     eyebrow: "Rooms & Rates",
     title: ["Four rooms.", "Choose how you stay."],
-    lead: "Only four of the villa's rooms are for guests — so this is a very small, VIP-level clinic. Take a room for yourself, or share one with a partner.",
+    lead: "The villa has five rooms, and only four are for guests — so this is a very small, VIP-level clinic. Take a room for yourself, or share one with a partner.",
     groupLabel: "Room type",
-    private: { title: "Private Room", desc: "A room of your own — king bed, AC, built-in desk and wardrobe.", cap: "One of the four guest rooms — yours alone." },
+    private: { title: "Private Room", desc: "A room of your own — AC, built-in desk and wardrobe.", cap: "One of the four guest rooms — yours alone." },
     shared: { title: "Shared Room", desc: "Two in a room — you come with a partner to share it.", cap: "One of the four guest rooms — shared with the partner you find." },
     dates: "Nov 16 – 26 or Dec 1 – 11, 2027",
-    per: "USD per person",
+    deposit: "deposit per guest to save your spot",
+    full: "Full price per person",
+    terms: "The $800 is part of the full price, not on top of it. It can be refunded until May 1, 2027, and not after that.",
     line: "Ten nights at the villa. Eleven days of surf sessions, coaching, rest, and good food.",
     yourRoom: "Your room",
     footBold: "Only four guest rooms.",
     foot: "When they are taken, the clinic is full. To hold yours, reply to Omer.",
+    guest: {
+      title: "The four guest rooms",
+      note: "The fifth room in the villa is Omer's.",
+      items: [
+        { n: "01", title: "Master Room", desc: "One big bed that two people can share." },
+        { n: "02", title: "Upper Room, Two Beds", desc: "Two separate beds. A good fit for two friends." },
+        { n: "03 · 04", title: "Two Lower Rooms", desc: "Good for sharing with a partner or a close friend." },
+      ],
+    },
   },
   stay: {
     eyebrow: "Your Stay",
@@ -114,7 +129,7 @@ const en = {
 export type Content = typeof en;
 
 const he: Content = {
-  nav: { brand: "סדנת הגלישה בסלדיטה", date: "16–26 בנובמבר · 1–11 בדצמבר 2027", cta: "חדרים ומחירים", switchLong: "English", switchShort: "EN", switchHref: "/" },
+  nav: { brand: "סדנת הגלישה בסלדיטה", date: "16–26 בנובמבר · 1–11 בדצמבר 2027", cta: "לשריין מקום", switchLong: "English", switchShort: "EN", switchHref: "/" },
   hero: {
     alt: "בריכת הוילה בין הדקלים",
     date: "שתי סדנאות · 16–26 בנובמבר או 1–11 בדצמבר 2027 · סלדיטה, מקסיקו",
@@ -127,7 +142,7 @@ const he: Content = {
     { label: "סדנה 1", value: "16–26 בנובמבר", sub: "2027" },
     { label: "משך", value: "10 לילות", sub: "11 ימים" },
     { label: "סדנה 2", value: "1–11 בדצמבר", sub: "2027" },
-    { label: "חדרים", value: "ארבעה בלבד", sub: "סדנה קטנה ברמת VIP" },
+    { label: "חדרים", value: "ארבעה בלבד", sub: "לאורחים, מתוך חמישה בוילה" },
     { label: "מיקום", value: "סלדיטה", sub: "גררו, מקסיקו" },
   ],
   space: {
@@ -151,13 +166,17 @@ const he: Content = {
     title: ["כל מה שצריך,", "ושום דבר מיותר."],
     items: [
       { title: "בריכה פרטית", desc: "בריכת שחייה ארוכה בין הדקלים — להתאוששות, להתקרר, או פשוט לצוף." },
-      { title: "חדרים פרטיים", desc: "חדרים מינימליסטיים עם מיטות קינג, ראשי מיטה מבטון, מיזוג וארונות קיר." },
+      { title: "חדרים פרטיים", desc: "חדרים מינימליסטיים עם ראשי מיטה מבטון, מיזוג וארונות קיר." },
       { title: "מטבח מלא", desc: "מטבח פתוח ברמת שף, עם כל מה שצריך כדי לבשל לקבוצה." },
       { title: "רשת ערסלים", desc: "רשת חבלים תלויה מעל החצר — מושלמת למתיחות ולהתנתקות." },
       { title: "ערבי סרטים", desc: "מקרן לערבי סרטי גלישה אחרי ימים ארוכים במים." },
       { title: "פינת עבודה", desc: "בכל חדר שולחן בטון מובנה, למי שצריך להישאר מחובר." },
       { title: "מיזוג אוויר", desc: "כל החדרים ממוזגים, לשינה עמוקה." },
       { title: "גן טרופי", desc: "קירות מכוסים צמחייה ודקלים בכל פינה — טבע ששזור בארכיטקטורה." },
+      { title: "ניקיון מלא", desc: "ניקיון מלא של כל הוילה, כל שלושה ימים." },
+      { title: "המבשלת שלנו", desc: "ארוחת בוקר בכל יום. ארוחת ערב בבית היא תוספת לבחירה, ובשאר הערבים יוצאים למסעדות." },
+      { title: "צילום וניתוח", desc: "הגלישה שלכם מצולמת מהחוף, ובכל יום שיחה אחד על אחד עם עומר." },
+      { title: "הסעה משדה התעופה", desc: "נסיעה של 45 דקות מאיסטפה/סיוואטנחו (ZIH), מאורגנת עבורכם." },
     ],
   },
   community: {
@@ -180,7 +199,7 @@ const he: Content = {
       { time: "10:00 – 12:00", title: "אחד על אחד עם עומר", text: "שיחה אישית וניתוח וידאו עם עומר, אחד על אחד — כל יום מחדש." },
       { time: "צהריים", title: "גלישה חופשית", text: "חוזרים למים יחד. כיף, צילומים, התרגשות." },
       { time: "אחר הצהריים", title: "שקיעה", text: "מבלים יחד, אוכלים וצופים בשקיעה." },
-      { time: "ערב", title: "הקרנה", text: "מקרינים את סרטוני היום וצופים בהם יחד. ארוחת ערב בבית עם המבשלת שלנו היא תוספת לבחירה." },
+      { time: "ערב", title: "הקרנה", text: "מקרינים את סרטוני היום וצופים בהם יחד. ארוחת ערב בבית עם המבשלת שלנו היא תוספת לבחירה, ובשאר הערבים יוצאים למסעדות." },
       { time: "לילה", title: "הקהילה המקומית", text: "יוצאים לפגוש את הקהילה המקומית." },
     ],
     outro: "פשוט זרימה קטנה.",
@@ -195,16 +214,27 @@ const he: Content = {
   rooms: {
     eyebrow: "חדרים ומחירים",
     title: ["ארבעה חדרים.", "בוחרים איך להתארח."],
-    lead: "רק ארבעה מחדרי הוילה מיועדים לאורחים — ולכן זו סדנה קטנה מאוד, ברמת VIP. אפשר לקחת חדר לעצמכם, או לחלוק חדר עם שותף או שותפה.",
+    lead: "בוילה יש חמישה חדרים, ורק ארבעה מהם מיועדים לאורחים — ולכן זו סדנה קטנה מאוד, ברמת VIP. אפשר לקחת חדר לעצמכם, או לחלוק חדר עם שותף או שותפה.",
     groupLabel: "סוג החדר",
-    private: { title: "חדר פרטי", desc: "חדר משלכם — מיטת קינג, מיזוג, שולחן עבודה וארון קיר.", cap: "אחד מארבעת חדרי האורחים — כולו שלכם." },
+    private: { title: "חדר פרטי", desc: "חדר משלכם — מיזוג, שולחן עבודה וארון קיר.", cap: "אחד מארבעת חדרי האורחים — כולו שלכם." },
     shared: { title: "חדר משותף", desc: "שניים בחדר — מגיעים עם שותף או שותפה לחדר.", cap: "אחד מארבעת חדרי האורחים — חולקים אותו עם השותף או השותפה שתמצאו." },
     dates: "16–26 בנובמבר או 1–11 בדצמבר 2027",
-    per: "דולר לאדם",
+    deposit: "מקדמה לאדם לשריון המקום",
+    full: "מחיר מלא לאדם",
+    terms: "המקדמה, \u2066$800\u2069, היא חלק מהמחיר המלא ולא תוספת עליו. אפשר לקבל אותה בחזרה עד 1 במאי 2027, ולא אחרי כן.",
     line: "עשרה לילות בוילה. אחד־עשר ימים של גלישה, אימון, מנוחה ואוכל טוב.",
     yourRoom: "החדר שלכם",
     footBold: "ארבעה חדרי אורחים בלבד.",
     foot: "כשהם נתפסים, הסדנה מלאה. כדי לשריין חדר — כתבו לעומר.",
+    guest: {
+      title: "ארבעת חדרי האורחים",
+      note: "החדר החמישי בוילה הוא של עומר.",
+      items: [
+        { n: "01", title: "חדר המאסטר", desc: "מיטה גדולה אחת ששניים יכולים לחלוק." },
+        { n: "02", title: "חדר עליון, שתי מיטות", desc: "שתי מיטות נפרדות. מתאים לשני חברים או חברות." },
+        { n: "03 · 04", title: "שני חדרים תחתונים", desc: "מתאימים לשניים שמרגישים בנוח יחד, זוג או חברים קרובים." },
+      ],
+    },
   },
   stay: {
     eyebrow: "השהות שלכם",
