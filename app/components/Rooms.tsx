@@ -2,13 +2,11 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import type { Content } from "../content";
+import { DEPOSIT, PRICES, usd } from "../prices";
 
-const PRICES = { private: 4400, shared: 3900 } as const;
 const GUESTS = { private: 1, shared: 2 } as const;
 type Kind = keyof typeof PRICES;
 const KINDS: Kind[] = ["private", "shared"];
-
-const usd = (n: number) => "$" + n.toLocaleString("en-US");
 
 /** Counts smoothly from the old price to the new one. */
 function useTween(target: number) {
@@ -54,7 +52,6 @@ export default function Rooms({ t }: { t: Content["rooms"] }) {
                 <span className="opt-title">{t[k].title}</span>
                 <span className="opt-desc">{t[k].desc}</span>
               </span>
-              <span className="opt-price" dir="ltr">{usd(PRICES[k])}</span>
             </button>
           ))}
         </div>
@@ -63,9 +60,11 @@ export default function Rooms({ t }: { t: Content["rooms"] }) {
       <div className="rate reveal" style={{ ["--d" as string]: "0.12s" }} aria-live="polite">
         <div className="rate-kicker">{o.title} · {t.dates}</div>
         <div className="rate-price">
-          <span dir="ltr">{usd(price)}</span>
-          <small>{t.per}</small>
+          <span dir="ltr">{usd(DEPOSIT)}</span>
+          <small>{t.deposit}</small>
         </div>
+        <div className="rate-full"><span>{t.full}</span><b dir="ltr">{usd(price)}</b></div>
+        <p className="rate-terms">{t.terms}</p>
         <p className="rate-line">{t.line}</p>
 
         {/* Four guest rooms; only yours is filled in — one guest, or you and your partner. */}

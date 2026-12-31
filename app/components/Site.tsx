@@ -4,6 +4,7 @@ import { content, type Lang } from "../content";
 import Nav from "./Nav";
 import Gallery from "./Gallery";
 import Rooms from "./Rooms";
+import { DEPOSIT, usd } from "../prices";
 
 const SPACE = ["villa-exterior", "pool-close", "kitchen-dining", "bedroom", "bedroom-workspace"];
 const COMMUNITY = ["group-dinner", "movie-night", "hammock-lounge", "pool-aerial"];
@@ -36,7 +37,7 @@ export default function Site({ lang }: { lang: Lang }) {
           <div className="pill"><i />{t.hero.pill}</div>
           <div className="hero-btns">
             <a href="#the-space" className="btn btn-ghost">{t.hero.explore}</a>
-            <a href="#rooms" className="btn btn-light">{t.nav.cta}</a>
+            <a href="#rooms" className="btn btn-light">{t.nav.cta} · <span dir="ltr">{usd(DEPOSIT)}</span></a>
           </div>
         </div>
         <div className="scroll-cue" />
@@ -155,6 +156,19 @@ export default function Site({ lang }: { lang: Lang }) {
       <section id="rooms" className="paper">
         <div className="wrap">
           <Rooms t={t.rooms} />
+          <div className="beds reveal">
+            <h3>{t.rooms.guest.title}</h3>
+            <p className="lead">{t.rooms.guest.note}</p>
+            <div className="amen">
+              {t.rooms.guest.items.map((r) => (
+                <div key={r.n}>
+                  <div className="amen-n">{r.n}</div>
+                  <div className="amen-t">{r.title}</div>
+                  <div className="amen-d">{r.desc}</div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
